@@ -1,0 +1,3 @@
+// ⚙️ ตั้งค่า Server URL ตรงนี้ที่เดียว
+export const API_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000';
+export const SOCKET_URL = process.env.NEXT_PUBLIC_SOCKET_URL || 'http://localhost:5000';
